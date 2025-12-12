@@ -8,6 +8,8 @@
 
 ## Die Entwicklung der Transistoren
 
+## Die Entwickluinv der Integrierten Schaltkreise
+
 ## Zusammenfassung 
 
 ## Literatur
